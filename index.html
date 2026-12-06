@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>SNAKE — Neon Edition</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="app">
+    <header id="hud">
+      <div class="hud-item"><span class="hud-label">Счёт</span><span id="score" class="hud-value">0</span></div>
+      <div class="hud-item"><span class="hud-label">Уровень</span><span id="level" class="hud-value">1</span></div>
+      <div class="hud-item"><span class="hud-label">Рекорд</span><span id="best" class="hud-value">0</span></div>
+      <div id="mute-hint" class="hud-hint">M — звук</div>
+    </header>
+
+    <div id="stage">
+      <canvas id="game" width="896" height="640" aria-label="Игра Змейка"></canvas>
+
+      <div id="overlay-menu" class="overlay">
+        <h1>SNAKE</h1>
+        <p class="subtitle">neon edition</p>
+        <p class="hint">Нажми <b>стрелку</b> или <b>Enter</b>, чтобы начать</p>
+        <p class="hint small">Клавиши: стрелки / WASD — движение, P или Esc — пауза, M — звук.<br>На телефоне — свайпы.</p>
+        <p id="menu-best" class="hint small"></p>
+      </div>
+
+      <div id="overlay-pause" class="overlay hidden">
+        <h2>ПАУЗА</h2>
+        <p class="hint">P или Esc — продолжить</p>
+      </div>
+
+      <div id="overlay-over" class="overlay hidden">
+        <h2>ИГРА ОКОНЧЕНА</h2>
+        <p class="big-score">Счёт: <span id="final-score">0</span></p>
+        <p id="new-record" class="record hidden">🏆 НОВЫЙ РЕКОРД!</p>
+        <p class="hint">Enter — сыграть ещё раз</p>
+      </div>
+    </div>
+
+    <footer id="footer">
+      <span>🍎 +10 · ⭐ бонус +50 · скорость растёт с уровнем</span>
+    </footer>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/snake.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
